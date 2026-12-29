@@ -1,0 +1,6 @@
+{
+  "name": "SongGuess",
+  "description": "A real-time multiplayer music guessing party game with four-segment progressive reveals, YouTube and licensed audio support, custom avatars, live scoring, and customizable lobbies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
